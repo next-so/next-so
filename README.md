@@ -23,3 +23,5 @@ development. PMI-certified. Based in Florence, Italy.
 - ✉️ s.oliva@live.it
 
 *Bilingual IT / EN.*
+
+
